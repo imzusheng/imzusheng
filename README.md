@@ -24,7 +24,7 @@
 ### What I Build
 
 - **Robotics & Real-Device UI** — Frontend engineering for robot desktop workbenches, mobile teleoperation apps, and company CMS platforms. Built Electron multi-robot fleet control & training clients, React Native LiDAR mapping & teleop apps, and Next.js portals shipped on real hardware.
-- **Physical Computing** — Building ESP32 hardware, parametric CAD enclosures, and Home Assistant integrations, including [Luma Remote Air](https://luma.zusheng.cc/air/) (a 3-key screenless light remote) and [PetPin R4 Mini](https://demo.zusheng.cc/pst-r4/) (a 4G/GNSS collar tracker).
+- **Physical Computing** — Building ESP32 hardware, parametric CAD enclosures, and Home Assistant integrations, including [Luma Air](https://github.com/luma-by-zusheng/luma-air) (open-source 3-key scene controller & switchable BLE gateway; [website](https://luma.zusheng.cc/air/), Gen 2 in private development) and [PetPin R4 Mini](https://demo.zusheng.cc/pst-r4/) (a 4G/GNSS collar tracker).
 - **Local AI & Tools** — Exploring self-hosted AI runtimes and native clients such as [Hermes Relay](https://relay.zusheng.cc/) (HarmonyOS client over direct WebSocket), focused on offline resilience and reliable state recovery.
 
 > *Recent commercial robotics and cross-platform projects are closed-source; selected case studies and architecture notes are documented at [zusheng.cc/works/](https://zusheng.cc/works/).*
@@ -33,7 +33,7 @@
 
 ### Toolkit
 
-`React` · `TypeScript` · `Electron` · `React Native` · `Next.js` · `Node.js` · `WebSocket` · `SSH / IPC` · `HarmonyOS / ArkTS` · `ESP32`
+`React` · `TypeScript` · `Vue` · `Electron` · `React Native` · `Next.js` · `Node.js` · `WebSocket` · `HarmonyOS / ArkTS` · `ESP32`
 
 ---
 
